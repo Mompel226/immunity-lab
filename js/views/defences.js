@@ -313,6 +313,8 @@
       b.addEventListener('click', function () { show(id); ctx.pick(id, { stay: true }); });
       bar.appendChild(b); btn[id] = b;
     });
+    /* the picture's buttons, clearly buttons, the same in every lab (labs-shared/picbuttons; Daniel, 28 Nov 2026, his choice B) */
+    if (global.PicButtons) global.PicButtons.mark(bar);
     sNext.addEventListener('click', function () { setStep(step + 1); });
     sAgain.addEventListener('click', function () { setStep(0); });
     sAll.addEventListener('click', function () {

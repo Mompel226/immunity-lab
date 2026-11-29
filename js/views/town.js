@@ -79,6 +79,8 @@
       b.addEventListener('click', function () { show(k); ctx.pick(k, { stay: true }); });
       bar.appendChild(b); btn[k] = b;
     });
+    /* the picture's buttons, clearly buttons, the same in every lab (labs-shared/picbuttons; Daniel, 28 Nov 2026, his choice B) */
+    if (global.PicButtons) global.PicButtons.mark(bar);
     function fit() {
       svg.setAttribute('viewBox', n1(-mL) + ' -6 ' + n1(W + mL + mR) + ' ' + n1(H + 12));
     }

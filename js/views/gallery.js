@@ -81,6 +81,8 @@
       stop: function () {}
     };
     paint();
+    /* the picture's buttons, clearly buttons, the same in every lab (labs-shared/picbuttons; Daniel, 28 Nov 2026, his choice B) */
+    if (spec.modes.length > 1 && global.PicButtons) global.PicButtons.mark(bar);
     return api;
   }
   global.Views.add('gallery', make);
