@@ -133,7 +133,7 @@
     var gLab = document.createElementNS(NSV, 'g'); svg.appendChild(gLab);
     var cr = document.createElementNS(NSV, 'rect'), lay = null, narrow = false, key = K.pinKey(S);
     /* each step: its motion, then a short beat; a single step stops where its picture stops (WKit.timeline) */
-    var TL = K.timeline(M, null, MOTION, 'From mother to baby'), R = TL.R, clock = TL.clock;
+    var TL = K.timeline(M, null, MOTION, 'From mother to baby', K.readAt(STEPS)), R = TL.R, clock = TL.clock;
     var itemsAt = K.itemsOf(function () { return lay; }, function (tt) { return labelsAt(clock(tt)); }, true), memo = {};
     function draw(tt, still) {
       var t = clock(tt);

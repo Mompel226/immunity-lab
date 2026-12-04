@@ -131,7 +131,7 @@
     var gLab = document.createElementNS(NSV, 'g'); svg.appendChild(gLab);
     var lay = null, narrow = false, key = K.pinKey(S);
     /* each step: its motion, then a short beat; a single step stops where its picture stops (WKit.timeline) */
-    var TL = K.timeline(M, null, MOTION, 'Cholera in the small intestine'), R = TL.R, clock = TL.clock;
+    var TL = K.timeline(M, null, MOTION, 'Cholera in the small intestine', K.readAt(STEPS)), R = TL.R, clock = TL.clock;
     var itemsAt = K.itemsOf(function () { return lay; }, function (tt) { return labelsAt(clock(tt)); }, true), memo = {};
     function draw(tt, still) {
       var t = clock(tt);

@@ -224,7 +224,7 @@
     var gLab = document.createElementNS(NSV, 'g'); svg.appendChild(gLab);
     var script = build(scriptOf()), lay = null, narrow = false, key = K.pinKey(S);
     /* each step: its motion, then a short beat; a single step stops where its picture stops (WKit.timeline) */
-    var TL = K.timeline(M, null, MOTION, title), R = TL.R, clock = TL.clock;
+    var TL = K.timeline(M, null, MOTION, title, K.readAt(steps)), R = TL.R, clock = TL.clock;
     /* one name per kind of thing: the first of each is enough to teach it (K.itemsOf keeps the first of each id) */
     var itemsAt = K.itemsOf(function () { return lay; }, function (t) { return render(script, clock(t), lay, narrow).labels; }), memo = {};
     function draw(t, still) {
