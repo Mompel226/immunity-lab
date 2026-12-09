@@ -13,7 +13,7 @@
   'use strict';
   var L = global.CircLearn, D = global.ImmDraw; if (!L || !D) return;
   var h = L.h, esc = L.esc, NS = 'http://www.w3.org/2000/svg';
-  var W = 600, H = 220;
+  var W = 600, H = 240;   /* 240: each pathogen's name (at H - 32) stands clear of the picture's foot on a phone too (tools/edge-names.mjs, 9 Dec 2026) */
   var KINDS = ['tri', 'round', 'sq'];
   var WORD = { tri: 'triangular', round: 'rounded', sq: 'square' };
   /* P, Q and R: the picture beside this station already calls its two pathogens A and B, in other colours */
@@ -68,7 +68,7 @@
       PG.forEach(function (p, i) {
         out += '<g class="af__pg' + (bad === i ? ' is-bad' : '') + '" data-i="' + i + '" role="button" tabindex="0" aria-label="' + p.name + ', with ' + WORD[p.kind] + ' antigens">' +
           '<rect class="af__hit" x="' + (p.x - 92) + '" y="6" width="184" height="' + (H - 12) + '" rx="12"/>' + drawn[i].svg +
-          '<text class="af__nm" x="' + p.x + '" y="' + (H - 12) + '" text-anchor="middle">' + p.name + '</text></g>';
+          '<text class="af__nm" x="' + p.x + '" y="' + (H - 32) + '" text-anchor="middle">' + p.name + '</text></g>';
       });
       Object.keys(bound).forEach(function (kd) {
         var i = bound[kd], p = PG[i], pose = D.bound(drawn[i].antigens[2], p.kind, .9, 'R');
