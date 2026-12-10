@@ -36,6 +36,7 @@ in its order and in its words. Then the questions say right or wrong, never the 
 | 🗺️ **The immunity map** | unsure where innate, acquired, active and passive immunity fit? In the stations about the defences and immunity, *See the immunity map* opens Dr Mompel’s one-page map of how they fit inside each other, big, over the lab; *× Close* goes back |
 | 🏘️ **A town of 96 people** | a disease arrives, week by week: no one vaccinated, most people vaccinated, and years after vaccination stopped |
 | 📖 **A shared glossary** | one wording per term, the same in every lab; press 한국어, 中文 or 日本語 to see each word's name in Korean, Chinese or Japanese (the definitions stay in English) |
+| 🗣 **Command phrases** | a button beside the glossary: what the words after the command word ask for (*State why* wants a reason, *Describe the results* none), one line a phrase, each with a real exam question |
 | 🎓 **IB and beyond, your choice** | a switch at the top of every station's Learn tab, *Show IB and beyond the syllabus*: on the first time a pupil opens the lab; turned off, it hides the IB lines and the ideas beyond the IGCSE syllabus, and the lab remembers the choice |
 | ✏️ **Typed answers** | hyphens and spaces do not count (*semi-permeable* = *semipermeable*); the right word with another ending or a small spelling slip counts as right, shown in amber with a short note so the pupil puts it right; a word that could be another term is never accepted by its sound |
 
